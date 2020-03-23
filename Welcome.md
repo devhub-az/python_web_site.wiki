@@ -1,0 +1,5 @@
+Bu repoda developerlərdən biri olmaq üçün əvvəlcə teleqramdakı qrupumuza qoşulmaq lazımdır.
+
+Link: [Telegram group](https://t.me/azepugdeveloperschat)
+
+Qrupda github-da hesabınızız linkini atmalısınız.
